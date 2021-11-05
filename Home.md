@@ -39,7 +39,7 @@ C:\Users\ASUS>C:\Users\ASUS\Desktop\ANT文档\ant.exe wallet export 0xF7D00Fefe5
 04bc8eec3611956b42bfc2cffdbfef90dc430bd9b3d807741edb45184aa31c8f
 ```
 #### 4. 打开浏览器，把钱包导入小狐狸（自行百度）
-
+![钱包](https://github.com/antnest-network/antdoc/blob/main/1217.png)
 #### 5. 在小狐狸中导入bsc测试网络
 ```
 网络名称：BSC TestNet
