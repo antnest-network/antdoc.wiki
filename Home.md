@@ -49,7 +49,7 @@ RPC URL: https://data-seed-prebsc-1-s1.binance.org:8545/
 区块浏览器URL：https://testnet.bscscan.com/
 ```
 #### 6. 在小狐狸中添加ANTZ代币地址  0x2a38a5dbbfeb0b655e5ac60dcab5ceb1435538ac
-
+![地址](https://github.com/antnest-network/antdoc/blob/main/2.png)
 #### 7. 领取BSC测试网测试币   https://testnet.binance.org/faucet-smart
 
 #### 8. 去Pancake兑换ANTZ 测试币  https://pancake.kiemtienonline360.com/#/swap (启动节点需要钱包地址里有至少0.1个bnb和10个ANTZ代币)
