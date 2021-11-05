@@ -3,7 +3,7 @@
 
 ##### 1、下载二进制软件包
 
-``` https://github.com/libp2p/go-libp2p/tree/master/examples/testutils ```
+``` https://github.com/antnest-network/ant/releases/download/v0.1.0/ant_0.1.0_linux_amd64.zip ```
 
 ##### 2、指定存储路径
 
