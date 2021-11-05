@@ -9,10 +9,10 @@
 
 `export ANT_PATH=/your storage path`
 
-##### 3、soft init
+##### 3、ant init
 `./ant init `
 
-##### 4、soft start
+##### 4、ant start
 `./ant daemon`
 
 ##### 5、Related CIL commands
