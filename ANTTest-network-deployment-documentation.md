@@ -1,1 +1,1 @@
-本文档流程有点复杂，需要沉下心，按照步骤一步一步完成，方可赚钱
+**The process of this document is a bit complicated, so you need to settle down and complete it step by step according to the steps to make money**
