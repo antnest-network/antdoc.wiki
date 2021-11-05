@@ -5,14 +5,17 @@
 
 ``` https://github.com/libp2p/go-libp2p/tree/master/examples/testutils ```
 
+##### 2、指定存储路径
 
-##### 2、初始化
+`export ANT_PATH=/自定义路径`
+
+##### 3、初始化
 `./ant init `
 
-##### 3、启动
+##### 4、启动
 `./ant daemon`
 
-##### 4、相关cil命令
+##### 5、相关cil命令
 `./ant -h`
 
 ***
