@@ -3,7 +3,7 @@
 
 ##### 1、Download binary 
 
-``` wget https://github.com/antnest-network/ant/releases/download/v0.1.0/ant_0.1.0_linux_amd64.zip ```
+``` wget https://github.com/antnest-network/ant/releases/download/v0.2.0/ant_0.2.0_linux_amd64.zip ```
 
 ##### 2、Environment variable storage path
 
