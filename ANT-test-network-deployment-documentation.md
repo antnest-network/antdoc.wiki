@@ -1,21 +1,21 @@
 **Deployment linux**
 
 
-##### 1、Download binary 
+##### 1 Download binary 
 
 ``` wget https://github.com/antnest-network/ant/releases/download/v0.2.0/ant_0.2.0_linux_amd64.zip ```
 
-##### 2、Environment variable storage path
+##### 2 Environment variable storage path
 
 `export ANT_PATH=/your storage path`
 
-##### 3、Ant init
+##### 3 Ant init
 `./ant init `
 
-##### 4、Ant start
+##### 4 Ant start
 `./ant daemon`
 
-##### 5、Related CIL commands
+##### 5 Related CIL commands
 `./ant -h`
 
 ***
